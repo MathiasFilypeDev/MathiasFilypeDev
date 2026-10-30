@@ -20,8 +20,8 @@ Atualmente estudando **React**, **boas práticas de desenvolvimento** e exploran
 ---
 
 ## 🚀 Projetos em destaque  
-- 🔥 [Desafio Open Source DIO](https://github.com/MathiasFilypeDev/dio-lab-open-source)  
-  *Contribuição em projeto open source, praticando GitHub Flow.*  
+- 🔥 [AI Project -> Fluxo - Sua gestão financeira como uma conversa de whatsapp ](https://the-personal-finance.lovable.app/)
+- 🔥 [AI Project -> Curriculo ATS - monte, analise e exporte em PDF](https://vocatio-boost.lovable.app/)
 
 - 📌 [O poder da comunicação](https://web.dio.me/articles/o-poder-da-comunicacao-dicas-que-mudarao-sua-forma-de-se-expressar-ef4558c69401)  
   *Artigo sobre habilidades de comunicação.*  
