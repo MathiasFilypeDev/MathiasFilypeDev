@@ -20,6 +20,7 @@ Atualmente estudando **React**, **boas práticas de desenvolvimento** e exploran
 ---
 
 ## 🚀 Projetos em destaque  
+- 📌 [Lumen Library] (https://lumen-library-alpha.vercel.app/)
 - 🔥 [AI Project -> Fluxo - Sua gestão financeira como uma conversa de whatsapp ](https://the-personal-finance.lovable.app/)
 - 🔥 [AI Project -> Curriculo ATS - monte, analise e exporte em PDF](https://vocatio-boost.lovable.app/)
 
